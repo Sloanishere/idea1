@@ -10,17 +10,22 @@
     <h1>Life XP Tracker</h1>
     <form id="xpForm">
       <input type="text" id="task" placeholder="What did you do?" required>
-      <select id="skill">
-        <option value="Strength">Strength</option>
-        <option value="Focus">Focus</option>
-        <option value="Wisdom">Wisdom</option>
-        <option value="Charisma">Charisma</option>
-      </select>
-      <input type="number" id="points" placeholder="XP points" required>
+      <select id="skill"></select>
+      <input type="number" id="points" placeholder="XP points" min="1" required>
       <button type="submit">Add XP</button>
     </form>
 
+    <details class="skill-manager">
+      <summary>Manage Skills</summary>
+      <form id="addSkillForm" class="add-skill-form">
+        <input type="text" id="newSkillName" placeholder="New skill name" maxlength="30">
+        <button type="submit">Add Skill</button>
+      </form>
+      <ul id="customSkillsList" class="custom-skills-list"></ul>
+    </details>
+
     <div id="xpDisplay"></div>
+    <div id="historyDisplay"></div>
   </div>
   <script src="script.js"></script>
 </body>

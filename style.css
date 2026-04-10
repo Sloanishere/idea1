@@ -20,3 +20,183 @@ input, select, button {
   margin-top: 2em;
   text-align: left;
 }
+
+/* --- Inputs & Buttons --- */
+input, select {
+  background: #1e1e1e;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 4px;
+}
+
+button {
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #43a047;
+}
+
+button:disabled {
+  background: #555;
+  color: #888;
+  cursor: not-allowed;
+}
+
+/* --- Skill Cards --- */
+.skill-card {
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 0.75em 1em;
+  margin-bottom: 0.75em;
+}
+
+.progress-bar-bg {
+  background: #333;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 4px 0;
+}
+
+.progress-bar-fill {
+  background: #4caf50;
+  height: 10px;
+  transition: width 0.3s ease;
+}
+
+/* --- History Section --- */
+#historyDisplay {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.history-entry {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  background: #1e1e1e;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  padding: 0.5em 0.75em;
+  margin-bottom: 0.5em;
+  flex-wrap: wrap;
+}
+
+.history-task {
+  flex: 1;
+  min-width: 100px;
+  font-weight: 500;
+}
+
+.skill-badge {
+  background: #333;
+  color: #ccc;
+  border-radius: 3px;
+  padding: 2px 6px;
+  font-size: 0.75em;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.history-xp {
+  color: #4caf50;
+  font-weight: bold;
+  font-size: 0.9em;
+}
+
+.history-time {
+  color: #777;
+  font-size: 0.8em;
+}
+
+.delete-entry-btn {
+  background: transparent;
+  color: #888;
+  border: 1px solid #444;
+  border-radius: 3px;
+  padding: 2px 6px;
+  font-size: 0.75em;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.delete-entry-btn:hover {
+  background: #c0392b;
+  color: #fff;
+  border-color: #c0392b;
+}
+
+.no-history {
+  color: #666;
+  font-style: italic;
+}
+
+/* --- Custom Skills Manager --- */
+.skill-manager {
+  margin: 1em 0;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 0.5em 1em;
+  text-align: left;
+}
+
+.skill-manager summary {
+  cursor: pointer;
+  color: #aaa;
+  font-size: 0.9em;
+  user-select: none;
+}
+
+.skill-manager summary:hover {
+  color: #fff;
+}
+
+.add-skill-form {
+  display: flex;
+  gap: 0.5em;
+  margin: 0.75em 0;
+}
+
+.add-skill-form input {
+  flex: 1;
+}
+
+.custom-skills-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.custom-skill-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.35em 0;
+  border-bottom: 1px solid #2a2a2a;
+  font-size: 0.9em;
+}
+
+.custom-skill-item:last-child {
+  border-bottom: none;
+}
+
+.remove-skill-btn {
+  background: transparent;
+  color: #888;
+  border: 1px solid #444;
+  border-radius: 3px;
+  padding: 2px 8px;
+  font-size: 0.8em;
+  cursor: pointer;
+}
+
+.remove-skill-btn:hover:not(:disabled) {
+  background: #c0392b;
+  color: #fff;
+  border-color: #c0392b;
+}
